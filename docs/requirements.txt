@@ -1,0 +1,3 @@
+sphinx==8.2.3
+alabaster==1.0.0
+sphinx-sitemap
